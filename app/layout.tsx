@@ -7,7 +7,11 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata = {
   title: "OmniaConverter | All-in-One Digital Workspace",
   description: "Converti, modifica e gestisci i tuoi file in locale.",
+  verification: {
+    google: "gLWg8HRpWok1kcZYP6CtV5Bf6dmBGd8SI4NXeiAjbEk",
+  },
 };
+
 
 export default function RootLayout({
   children,
@@ -21,7 +25,7 @@ export default function RootLayout({
         <nav className="bg-white border-b border-gray-200 sticky top-0 z-50">
           <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
             <Link href="/" className="text-2xl font-extrabold tracking-tight">
-              Omnia<span className="text-blue-600">Converter</span>
+              Qubit<span className="text-blue-600">.</span>
             </Link>
             
             <div className="flex gap-6 text-sm font-bold text-gray-500">
