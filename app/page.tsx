@@ -104,7 +104,7 @@ export default function Home() {
     <main className="min-h-screen bg-gray-50 flex flex-col items-center px-4 py-16">
       <div className="text-center mb-8">
         <h1 className="text-4xl font-extrabold text-gray-900 mb-2 tracking-tight">
-          Qubit <span className="text-blue-600">Convert</span>
+          Omnia <span className="text-blue-600">Converter</span>
         </h1>
         <p className="text-gray-500 max-w-md mx-auto">
           Converti i tuoi file video, audio e immagini in locale direttamente nel browser.
